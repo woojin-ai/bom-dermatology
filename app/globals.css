@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdf6f3;
+  --foreground: #2b2320;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dmsans);
+  --font-display: var(--font-dmserif);
+
+  /* BOM DERMATOLOGY 브랜드 색상 토큰 (코랄 · 피치) */
+  --color-brand-bg: #fdf6f3;
+  --color-brand-surface: #ffffff;
+  --color-brand-ink: #2b2320;
+  --color-brand-ink-secondary: #7a6d67;
+  --color-brand-primary: #e8836a;
+  --color-brand-primary-hover: #d06850;
+  --color-brand-accent: #f5b8a3;
+  --color-brand-accent-soft: #fceae4;
+  --color-brand-line: #f0e0d8;
+  --color-brand-dark: #241d1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* DM Serif Display only ships weight 400 — components were written
+   assuming a variable-weight display font, so force the weight here
+   instead of stripping font-semibold/font-bold off every heading. */
+.font-display {
+  font-weight: 400 !important;
+}
